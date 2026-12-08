@@ -1,0 +1,40 @@
+{
+  "default_case": 3,
+  "changed_case": 72,
+  "collections_exercised": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "policies_exercised": [
+    "full",
+    "data_only",
+    "complete",
+    "value_sensitive"
+  ],
+  "observed_controls": [
+    "graph node activated with Enter",
+    "replay rewind/Next/range End",
+    "node selector roots/profile/views/answers",
+    "final source-version disclosure",
+    "explicit partial answer/missing key",
+    "zero-step queue",
+    "revision13 hides stale result and disables export",
+    "Reset default",
+    "census45wrong cases",
+    "pagination",
+    "empty search and clear",
+    "actual JSON3/72 and180row CSV exact"
+  ],
+  "manual_gaps": [
+    "Actual200%browserzoom",
+    "OSreducedmotionactivation",
+    "Spokenscreenreader",
+    "Fullkeyboardjourney",
+    "Independentusability"
+  ],
+  "opening_anchor": "Needs fresh hosted URL/scroll wait before claiming navigation verified"
+}

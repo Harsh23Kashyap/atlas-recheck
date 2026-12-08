@@ -1,0 +1,6 @@
+{
+  "maintenance_receipts": 288,
+  "cached_node_values": 3168,
+  "answer_comparisons": 864,
+  "independent_engine": "SQLite joins, grouping, distinct keys; Boolean transitive closure; independent cache state and provenance reconstruction"
+}

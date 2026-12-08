@@ -1,0 +1,20 @@
+[
+  {
+    "file": "atlas-recheck-case-3.json",
+    "case": 3,
+    "complete_family_inputs_case_all_policies_initial_and_hashes_exact": true,
+    "sha256": "6aa6ec67dd4f020e24191aa000280f7598085f08b87e1342281ab39c2898264d"
+  },
+  {
+    "file": "atlas-recheck-case-72.json",
+    "case": 72,
+    "complete_family_inputs_case_all_policies_initial_and_hashes_exact": true,
+    "sha256": "ebd8982ec638513461ecce8f418a875a01dde1ed1652fd384aa39c0f40fe1f2b"
+  },
+  {
+    "file": "atlas-recheck-census.csv",
+    "rows": 180,
+    "all_exported_fields_exact": true,
+    "sha256": "b7f0118e232406e6a2161ff8ac74cff632c075615940d6c7753832dbc64d9d78"
+  }
+]

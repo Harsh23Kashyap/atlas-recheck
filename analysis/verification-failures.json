@@ -1,0 +1,13 @@
+[
+  {
+    "utc": "2026-12-08T01:22:03.773959+00:00",
+    "stage": "first independent SQLite check",
+    "error": "view join count: case4/complete expected0,got1",
+    "cause": "View-function calls that abstain before joining were counted as actual join evaluations.",
+    "correction": "Count evaluated view nodes only when the resulting status is not abstain.",
+    "first_raw": "results/first-primary-study.json",
+    "first_raw_sha256": "ff321ff3491598127469be947d55d87f1c44b1387e28c3ce29f8dac88904fa98",
+    "sealed_protocol_and_inputs_unchanged": true,
+    "scope": "Diagnostic work counter correction; complete rerun and independent verification required."
+  }
+]

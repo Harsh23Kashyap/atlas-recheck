@@ -1,0 +1,12 @@
+[
+  {
+    "scenario": "recover",
+    "error": "Saved study could not be loaded (HTTP 503).\n\nRetry saved study",
+    "recoveredCase": "Saved case 3 of 72 · Context-year correction\nReset default\nExport complete case"
+  },
+  {
+    "scenario": "badchecksum",
+    "error": "Saved study failed its integrity check.\n\nRetry saved study",
+    "recoveredCase": "Saved case 3 of 72 · Context-year correction\nReset default\nExport complete case"
+  }
+]

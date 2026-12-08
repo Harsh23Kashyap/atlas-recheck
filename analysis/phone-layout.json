@@ -1,0 +1,26 @@
+[
+  {
+    "view": "Inspect",
+    "graphVisible": false,
+    "scroll": 390,
+    "width": 390
+  },
+  {
+    "view": "Compare",
+    "graphVisible": false,
+    "scroll": 390,
+    "width": 390
+  },
+  {
+    "view": "Census",
+    "graphVisible": false,
+    "scroll": 390,
+    "width": 390
+  },
+  {
+    "view": "Methods",
+    "graphVisible": false,
+    "scroll": 390,
+    "width": 390
+  }
+]

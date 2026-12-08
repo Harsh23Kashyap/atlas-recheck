@@ -1,0 +1,48 @@
+{
+  "status": "passed",
+  "known_answers": [
+    "Harmless title whitespace stops at unchanged profile",
+    "Unrelated root causes no dependent recheck",
+    "Row reorder changes root but canonical key/view values stay equal",
+    "Context-year correction moves exact31/26totals to2026",
+    "Entity mismatch abstains for A and makes combined answer partial",
+    "Key normalization repair restores B total90",
+    "Absent key explicitly partial; known matched total43",
+    "Multi-root revision lists both changed roots"
+  ],
+  "joint_row_reorder_invariances": 78,
+  "corruptions": [
+    {
+      "name": "answer_total",
+      "caught": true,
+      "reason": "cached semantic values"
+    },
+    {
+      "name": "guidance_edge",
+      "caught": true,
+      "reason": "declared graph changed"
+    },
+    {
+      "name": "root_version",
+      "caught": true,
+      "reason": "policy root-version audit"
+    },
+    {
+      "name": "view_row",
+      "caught": true,
+      "reason": "cached semantic values"
+    },
+    {
+      "name": "evaluation_count",
+      "caught": true,
+      "reason": "evaluation count"
+    },
+    {
+      "name": "required_recheck",
+      "caught": true,
+      "reason": "required recheck sequence"
+    }
+  ],
+  "byte_identical_replay": true,
+  "raw_sha256": "4af1011031921503dc07689993576b10a6b46d4a21aa55284d0e8e380c8aef14"
+}

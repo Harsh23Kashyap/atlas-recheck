@@ -1,0 +1,50 @@
+{
+  "seconds": 0.16526066599908518,
+  "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "platform": "macOS-26.6-arm64-arm-64bit-Mach-O",
+  "raw_bytes": 3377653,
+  "raw_sha256": "4af1011031921503dc07689993576b10a6b46d4a21aa55284d0e8e380c8aef14",
+  "status": "primary computation complete; independent validation pending",
+  "summary": {
+    "full": {
+      "revision_evaluations": 792,
+      "initial_evaluations": 66,
+      "answer_mismatches": 0,
+      "cases_with_wrong_answer": 0,
+      "stale_node_occurrences": 0,
+      "dependency_fingerprint_mismatches": 0,
+      "view_join_evaluations": 102,
+      "unchanged_evaluations": 591
+    },
+    "data_only": {
+      "revision_evaluations": 186,
+      "initial_evaluations": 66,
+      "answer_mismatches": 96,
+      "cases_with_wrong_answer": 45,
+      "stale_node_occurrences": 195,
+      "dependency_fingerprint_mismatches": 132,
+      "view_join_evaluations": 30,
+      "unchanged_evaluations": 66
+    },
+    "complete": {
+      "revision_evaluations": 315,
+      "initial_evaluations": 66,
+      "answer_mismatches": 0,
+      "cases_with_wrong_answer": 0,
+      "stale_node_occurrences": 0,
+      "dependency_fingerprint_mismatches": 0,
+      "view_join_evaluations": 57,
+      "unchanged_evaluations": 114
+    },
+    "value_sensitive": {
+      "revision_evaluations": 261,
+      "initial_evaluations": 66,
+      "answer_mismatches": 0,
+      "cases_with_wrong_answer": 0,
+      "stale_node_occurrences": 0,
+      "dependency_fingerprint_mismatches": 0,
+      "view_join_evaluations": 51,
+      "unchanged_evaluations": 60
+    }
+  }
+}
