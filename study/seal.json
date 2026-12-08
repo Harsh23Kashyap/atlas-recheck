@@ -1,0 +1,21 @@
+{
+  "sealed_utc": "2026-12-08T01:19:26.944890+00:00",
+  "stage": "Before workflow evaluation, cache-policy simulation or outcome inspection",
+  "files": [
+    {
+      "path": "study/PROTOCOL.md",
+      "bytes": 10002,
+      "sha256": "f21ec3a4baf25a842f9dea63c30c1ec15f9830d168fdf8c78d4a12237e46d1ab"
+    },
+    {
+      "path": "study/inputs.json",
+      "bytes": 80991,
+      "sha256": "2291be9852cf6c5720eae1c20b3b6eb570c25b12104c38ce2cb4109b2b6d7410"
+    },
+    {
+      "path": "code/prepare_inputs.py",
+      "bytes": 3042,
+      "sha256": "f265c7809b1da0753472479ac87a211fbe8f7ad985fb4004c76773c543242f5f"
+    }
+  ]
+}
